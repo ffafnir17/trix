@@ -1,0 +1,2 @@
+# trix
+CLI trigonometry equations
